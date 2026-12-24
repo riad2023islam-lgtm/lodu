@@ -1,0 +1,7 @@
+{
+  "name": "ludo-server",
+  "version": "0.1.0",
+  "scripts": { "install": "node-gyp rebuild", "start": "node src/server.js", "test": "node test/smoke.js" },
+  "dependencies": { "socket.io": "^4.7.5" },
+  "devDependencies": { "socket.io-client": "^4.7.5" }
+}
